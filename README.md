@@ -21,7 +21,7 @@ Registro transparente do uso de ferramentas de Inteligência Artificial como apo
 ### Sobre o Uso das Ferramentas
 * **Autor:** Pedro Nunes Pereira
 * **Ferramentas utilizadas:** Gemini (Google), Claude (Anthropic) e OpenCode (agente Big Pickle)
-* **Papel da IA:** Ferramenta de apoio para tirar dúvidas de código, revisar erros de ambiente/Git, sugerir estilizações e estruturar textos. Toda a concepção do projeto, relatos pessoais, escolha visual, modelagem das 10 tabelas, integração da API, regras de negócio e testes locais/VM Linux foram desenvolvidos e validados pelo autor.
+* **Papel da IA:** Ferramenta de apoio para tirar dúvidas de código, revisar erros de ambiente/Git, sugerir estilizações, estruturar textos e gerar trechos de código das APIs . Toda a concepção do projeto, relatos pessoais, escolha visual, modelagem das 10 tabelas, regras de negócio e testes locais/VM Linux foram desenvolvidos e validados pelo autor.
 
 ---
 
